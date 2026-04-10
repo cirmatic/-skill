@@ -1,0 +1,221 @@
+{
+  "pdf_path": "/home/cirmatic/BUAA/frb/CuriousVLA/CuriousVLA.pdf",
+  "meta": {
+    "pages": 19,
+    "file_size_mb": 3.824,
+    "creator": " XeTeX output 2026.04.05:1652",
+    "producer": "xdvipdfmx \\(20220710\\"
+  },
+  "classification": {
+    "track": "main",
+    "group": "paper",
+    "ppt_pages": [],
+    "ppt_note": "Not applicable."
+  },
+  "summary": {
+    "pass": 15,
+    "fail": 0,
+    "warn": 7,
+    "total": 22
+  },
+  "checks": [
+    {
+      "key": "pdf_source_type",
+      "title": "PDF来源应为LaTeX/Word导出",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "",
+      "evidence": "Creator/Producer:  XeTeX output 2026.04.05:1652 / xdvipdfmx \\(20220710\\",
+      "detail": "unknown_text_pdf视为文本型可审，但会在结果中保留风险提示。"
+    },
+    {
+      "key": "track_detection",
+      "title": "赛道识别",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "",
+      "evidence": "Keyword matched: 主赛道",
+      "detail": "识别结果: main"
+    },
+    {
+      "key": "group_detection",
+      "title": "组别识别",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "",
+      "evidence": "Semantic keywords matched paper group: ['模型', '算法', '系统', '框架', '实验', '训练', '性能', '精度']",
+      "detail": "识别结果: paper"
+    },
+    {
+      "key": "section_cover",
+      "title": "结构项检查: cover",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 5, y=44.0, text='北京航空航天大学第三十六届“冯如杯”竞赛主赛道参'",
+      "evidence": "tokens=['北京航空航天大学', '冯如杯', '赛道']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "section_cn_abstract",
+      "title": "结构项检查: cn_abstract",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 2, y=83.0, text='摘要'",
+      "evidence": "tokens=['摘要']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "section_en_abstract",
+      "title": "结构项检查: en_abstract",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 3, y=83.0, text='Abstract'",
+      "evidence": "tokens=['Abstract', 'ABSTRACT']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "section_toc",
+      "title": "结构项检查: toc",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 4, y=83.0, text='目录'",
+      "evidence": "tokens=['目录']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "section_body",
+      "title": "结构项检查: body",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 4, y=125.0, text='一、'",
+      "evidence": "tokens=['绪论', '引言', '第一章', '一、']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "section_refs",
+      "title": "结构项检查: refs",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 4, y=697.0, text='参考文献'",
+      "evidence": "tokens=['参考文献']",
+      "detail": "基于全文关键字定位。"
+    },
+    {
+      "key": "anonymity",
+      "title": "匿名性检查（显式身份字段）",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "",
+      "evidence": "No explicit identity field matched.",
+      "detail": "仅覆盖显式字段，隐式泄露需人工复核。"
+    },
+    {
+      "key": "anonymity_hidden_leak",
+      "title": "匿名性隐式泄露风险",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "",
+      "evidence": "Rule requires semantic judgement.",
+      "detail": "如项目名称、致谢、实验地点等隐式身份信息需人工复核。"
+    },
+    {
+      "key": "title_font",
+      "title": "题目字体接近华文中宋",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "page 1, y=370.0, text='Curious-VLA'; page 1, y=413.0, text='题的探索多样性增强框架'",
+      "evidence": "Title lines extracted from cover page.",
+      "detail": "中文题目应接近华文中宋，英文段允许为 Times 系。"
+    },
+    {
+      "key": "subtitle_font",
+      "title": "副标题字体接近华文新魏",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "page 1",
+      "evidence": "No subtitle line detected.",
+      "detail": "未检测到副标题；若论文存在副标题，请人工核对其字体。"
+    },
+    {
+      "key": "body_font_english",
+      "title": "正文英文/数字字体接近Times New Roman",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "pages 1-19",
+      "evidence": "fonts=['timesnrcyrmt', 'stzhongsongb', 'fandolhei-regular', 'fandolsong-regular', 'fandolsong-bold', 'timesnrcyrmt-bold', 'couriernewpsmt', 'cmmi12', 'cmmi8', 'cmsy10', 'cmr12', 'cmr8']",
+      "detail": "依据字体名判断，子集字体名称已归一化。"
+    },
+    {
+      "key": "body_font_chinese",
+      "title": "正文中文字体接近宋体系",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "pages 1-19",
+      "evidence": "fonts=['timesnrcyrmt', 'stzhongsongb', 'fandolhei-regular', 'fandolsong-regular', 'fandolsong-bold', 'timesnrcyrmt-bold', 'couriernewpsmt', 'cmmi12', 'cmmi8', 'cmsy10', 'cmr12', 'cmr8']",
+      "detail": "接受宋体或FandolSong等宋体系字体。"
+    },
+    {
+      "key": "body_font_size",
+      "title": "正文字号接近小四（约12pt）",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "pages 4-19",
+      "evidence": "median_body_font_size=12.00",
+      "detail": "按正文区域中位字号判断。"
+    },
+    {
+      "key": "word_count",
+      "title": "字数要求检查",
+      "determinism": "deterministic",
+      "status": "pass",
+      "location": "pages 1-19",
+      "evidence": "char_count=16006",
+      "detail": "主赛道论文组应5000至20000字。"
+    },
+    {
+      "key": "line_spacing",
+      "title": "1.5倍行距/段前段后精确值",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "pages 1-19",
+      "evidence": "policy=manual_review",
+      "detail": "PDF对象可近似估计，但跨模板误差较高。"
+    },
+    {
+      "key": "page_margin",
+      "title": "页边距精确值检查（25/25/30/20mm）",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "pages 1-19",
+      "evidence": "policy=manual_review",
+      "detail": "需要稳定版面对象映射，建议人工复核。"
+    },
+    {
+      "key": "figure_table_caption",
+      "title": "图题下置、表题上置及字号加粗",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "pages 1-19",
+      "evidence": "policy=manual_review",
+      "detail": "可部分自动检查，当前版本保守标记人工复核。"
+    },
+    {
+      "key": "cover_logo",
+      "title": "封面校徽真实性",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "page 1",
+      "evidence": "policy=manual_review",
+      "detail": "图像语义识别不作为确定性结论。"
+    },
+    {
+      "key": "similar_fonts",
+      "title": "“类似字体”条款",
+      "determinism": "warning",
+      "status": "warn",
+      "location": "pages 1-19",
+      "evidence": "policy=manual_review",
+      "detail": "规范中的“类似”存在解释空间，保留人工判断。"
+    }
+  ]
+}
